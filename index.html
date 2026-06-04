@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+  name="viewport"
+  content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+/>
+  <title>泉州木偶戏 H5</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <!-- 音乐控制按钮 -->
+<button id="musicToggleBtn" class="music-toggle-btn">🎵</button>
+
+  <main class="app">
+
+    <!-- 第一幕 -->
+    <section class="scene active scene01" id="scene01">
+      <img class="scene-bg scene01-bg-image" src="./assets/scene01/city_outline.png" alt="古城背景" />
+
+      <svg class="scene01-svg scene01-svg-left" viewBox="0 0 240 720" aria-hidden="true">
+        <g fill="none" stroke="rgba(180,136,92,0.18)" stroke-width="1.1">
+          <path class="draw-path" d="M38,108 C66,78 100,72 124,92 C142,106 152,130 174,138 C194,144 214,136 228,120" />
+          <path class="draw-path" d="M64,132 C82,122 92,108 102,92" />
+          <path class="draw-path" d="M84,152 C96,138 110,128 126,124" />
+          <path class="draw-path" d="M40,430 C68,410 96,402 126,410 C148,416 166,430 188,436 C208,442 226,438 238,426" />
+        </g>
+        <g fill="rgba(233,178,126,0.13)">
+          <circle cx="82" cy="118" r="8" />
+          <circle cx="108" cy="106" r="7" />
+          <circle cx="136" cy="126" r="9" />
+          <circle cx="108" cy="448" r="9" />
+        </g>
+      </svg>
+
+      <svg class="scene01-svg scene01-svg-right" viewBox="0 0 240 720" aria-hidden="true">
+        <g fill="none" stroke="rgba(180,136,92,0.14)" stroke-width="1.1">
+          <path class="draw-path" d="M32,148 C58,126 84,120 116,126 C140,132 160,146 184,152 C206,158 222,156 236,144" />
+          <path class="draw-path" d="M70,176 C82,164 96,156 112,152" />
+          <path class="draw-path" d="M38,518 C60,500 90,492 118,500 C138,506 154,518 176,524 C198,530 220,528 236,518" />
+        </g>
+        <g fill="rgba(233,178,126,0.12)">
+          <circle cx="126" cy="166" r="7" />
+          <circle cx="152" cy="190" r="8" />
+          <circle cx="110" cy="512" r="8" />
+        </g>
+      </svg>
+
+      <div class="scene01-content">
+        <div class="scene-title scene01-title">
+          <svg class="scene01-title-art" viewBox="0 0 390 150" xmlns="http://www.w3.org/2000/svg" aria-label="刺桐入戏" role="img">
+            <defs>
+              <linearGradient id="citongTitleGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#b87333" />
+                <stop offset="42%" stop-color="#865125" />
+                <stop offset="100%" stop-color="#c98f45" />
+              </linearGradient>
+              <filter id="citongTitleShadow" x="-20%" y="-30%" width="140%" height="170%">
+                <feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#5f3518" flood-opacity="0.23" />
+                <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#fff1cc" flood-opacity="0.72" />
+              </filter>
+              <mask id="citongTitleMask">
+                <rect width="100%" height="100%" fill="black" />
+                <text x="195" y="86" text-anchor="middle" class="citong-title-mask-text">刺桐入戏</text>
+              </mask>
+            </defs>
+
+            <text x="195" y="86" text-anchor="middle" class="citong-title-shadow">刺桐入戏</text>
+            <text x="195" y="86" text-anchor="middle" class="citong-title-fill">刺桐入戏</text>
+
+            <g mask="url(#citongTitleMask)" class="citong-title-inside">
+              <path d="M36 45 Q58 20 82 45 Q106 20 132 45" />
+              <path d="M45 56 L126 56" />
+              <path d="M145 63 L162 47 L179 63" />
+              <path d="M151 63 L151 84 L173 84 L173 63" />
+              <path d="M188 58 C210 50 222 50 245 58" />
+              <path d="M190 67 C212 59 224 59 247 67" />
+              <path d="M258 97 C284 109 326 107 354 90 C339 114 288 122 250 103 Z" />
+              <path d="M278 92 L278 62" />
+              <path d="M282 64 C300 72 315 82 326 92" />
+              <circle cx="73" cy="82" r="3.2" />
+              <circle cx="80" cy="75" r="2.6" />
+              <circle cx="87" cy="82" r="3.2" />
+              <circle cx="314" cy="66" r="3.2" />
+              <circle cx="321" cy="59" r="2.6" />
+              <circle cx="328" cy="66" r="3.2" />
+            </g>
+
+            <text x="195" y="86" text-anchor="middle" class="citong-title-stroke">刺桐入戏</text>
+          </svg>
+
+          <p class="scene01-subtitle">我从一张入戏票出发，选择我的木偶身份。</p>
+        </div>
+
+        <div class="scene01-ticket-guide" aria-hidden="true">
+          <img src="./assets/scene01/ticket_main.png" alt="入戏票" />
+          <div class="scene01-ticket-guide-text">完成每一幕，可收集一枚戏章，最终盖满入戏票。</div>
+        </div>
+
+        <div class="scene01-stage-wrap">
+          <div class="scene01-stage-glow"></div>
+          <img class="scene01-stage" src="./assets/scene01/stage_main.png" alt="戏台" />
+
+          <div class="puppet-choices scene01-puppet-list">
+            <button class="puppet-card scene01-puppet-card" data-puppet="xiaosheng" type="button">
+              <span class="scene01-puppet-frame"></span>
+              <span class="scene01-puppet-img-box">
+                <img class="scene01-puppet-img" src="./assets/puppets/puppet_xiaosheng.png" alt="小生木偶" />
+              </span>
+              <span class="scene01-puppet-name">小生</span>
+            </button>
+
+            <button class="puppet-card scene01-puppet-card" data-puppet="huadan" type="button">
+              <span class="scene01-puppet-frame"></span>
+              <span class="scene01-puppet-img-box">
+                <img class="scene01-puppet-img" src="./assets/puppets/puppet_huadan.png" alt="花旦木偶" />
+              </span>
+              <span class="scene01-puppet-name">花旦</span>
+            </button>
+
+            <button class="puppet-card scene01-puppet-card" data-puppet="choujue" type="button">
+              <span class="scene01-puppet-frame"></span>
+              <span class="scene01-puppet-img-box">
+                <img class="scene01-puppet-img" src="./assets/puppets/puppet_choujue.png" alt="丑角木偶" />
+              </span>
+              <span class="scene01-puppet-name">丑角</span>
+            </button>
+          </div>
+        </div>
+
+        <button class="main-btn scene01-start-btn" id="startBtn" disabled>选择木偶后入戏</button>
+      </div>
+
+      <div class="scene01-code-waves" aria-hidden="true">
+        <svg class="code-wave code-wave-back" viewBox="0 0 430 160" preserveAspectRatio="none">
+          <path d="M-60,98 C-20,82 20,82 58,98 C98,116 132,116 172,98 C212,80 252,80 292,98 C334,116 374,116 430,92 C460,80 490,82 520,96 L520,170 L-60,170 Z"></path>
+        </svg>
+        <svg class="code-wave code-wave-mid" viewBox="0 0 430 160" preserveAspectRatio="none">
+          <path d="M-60,116 C-18,94 22,96 64,116 C104,134 144,132 184,112 C224,92 264,94 306,116 C348,138 390,132 430,108 C466,88 494,92 520,112 L520,170 L-60,170 Z"></path>
+        </svg>
+        <svg class="code-wave code-wave-front" viewBox="0 0 430 160" preserveAspectRatio="none">
+          <path d="M-60,132 C-16,110 24,112 68,132 C110,152 150,148 190,128 C230,108 270,112 312,132 C354,152 392,148 434,124 C466,106 494,110 520,128 L520,170 L-60,170 Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 第二幕 -->
+    <section class="scene" id="scene02">
+      <img class="scene-bg scene02-bg" src="./assets/scene02/scene02_street_bg.png" alt="泉州街巷背景" />
+      <img class="scene02-next-bg-preview" src="./assets/scene03/scene03_nanyin_bg.png" alt="第三幕预览背景" />
+
+      <div class="scene02-layer-intro" id="scene02LayerIntro" aria-hidden="true">
+        <img class="intro-soft-bg" src="./assets/scene02/intro_layers/intro_bg_soft.png" alt="" />
+        <img class="intro-layer intro-flower" id="introLayerFlower" src="./assets/scene02/intro_layers/layer_citong_flower.png" alt="" />
+        <img class="intro-layer intro-towers" id="introLayerTowers" src="./assets/scene02/intro_layers/layer_twin_towers.png" alt="" />
+        <img class="intro-layer intro-left-building" id="introLayerLeftBuilding" src="./assets/scene02/intro_layers/layer_left_building.png" alt="" />
+        <img class="intro-layer intro-right-building" id="introLayerRightBuilding" src="./assets/scene02/intro_layers/layer_right_building.png" alt="" />
+
+        <div class="intro-bubble bubble-citong" data-bubble="citong">
+          <div class="bubble-string"></div>
+         <div class="bubble-title">刺桐花记</div>
+<strong>刺桐花</strong>
+<p>花影落在古厝墙头，像是泉州老街给我递来的第一张请帖。</p>
+        </div>
+
+        <div class="intro-bubble bubble-towers" data-bubble="towers">
+          <div class="bubble-string"></div>
+         <div class="bubble-title">古城远望</div>
+<strong>东西塔</strong>
+<p>双塔静静立在远处，像两盏旧时的灯，替古城守着来路。</p>
+        </div>
+
+        <div class="intro-bubble bubble-left-building" data-bubble="left-building">
+          <div class="bubble-string"></div>
+          <div class="bubble-title">红砖古厝</div>
+<strong>红砖墙面</strong>
+<p>砖缝里藏着海风、烟火和旧时光，走近才听见街巷的温度。</p>
+        </div>
+
+        <div class="intro-bubble bubble-right-building" data-bubble="right-building">
+          <div class="bubble-string"></div>
+          <div class="bubble-title">街巷戏影</div>
+<strong>骑楼招幡</strong>
+<p>招幡在檐下轻轻晃动，像是在提醒我：戏台就在更深处。</p>
+        </div>
+
+        <div class="scene02-intro-summary" id="scene02IntroSummary">
+          <span class="summary-knot"></span>
+          <div class="summary-label">街巷小记</div>
+          <p id="scene02IntroSummaryText">刺桐花、古塔与红砖古厝，在街巷里慢慢显影。</p>
+        </div>
+
+        <div class="scene02-intro-conclusion" id="scene02IntroConclusion">
+          <div class="conclusion-top">入巷总记</div>
+          <p>
+  花影、古塔、红砖和招幡，把泉州老街一点点铺开。
+  我顺着这些线索往前走，像走进一段还没开场的戏。
+</p>
+        </div>
+      </div>
+
+      <div class="scene02-enter-overlay" id="scene02EnterOverlay">
+        <div class="scene02-enter-card scene02-progress-card">
+          <div class="scene02-entry-title">街巷渐显</div>
+          <p class="scene02-entry-text" id="scene02EntryStatus">石板路慢慢亮起，我正走进泉州古街。</p>
+
+          <div class="scene02-entry-progress" id="scene02EntryProgress">
+            <div class="entry-road-mark entry-road-left">古厝</div>
+            <div class="entry-road-track">
+              <span class="entry-road-stone"></span>
+              <span class="entry-road-fill" id="scene02EntryFill"></span>
+              <span class="entry-road-puppet"></span>
+            </div>
+            <div class="entry-road-mark entry-road-right">戏台</div>
+          </div>
+
+          <div class="scene02-entry-hint">红砖、灯影、石板路，正在引我入巷。</div>
+        </div>
+      </div>
+
+      <div class="scene-title scene02-title">
+        <h1>街巷寻台</h1>
+        <p>我沿着古厝街巷，寻找通往戏台的入口。</p>
+      </div>
+
+      <div class="scene02-guide">
+        <div class="scene02-guide-item is-current" data-step-label="door">木门</div>
+        <div class="scene02-guide-item" data-step-label="eave">屋檐</div>
+        <div class="scene02-guide-item" data-step-label="brick">红砖</div>
+        <div class="scene02-guide-item" data-step-label="window">花窗</div>
+      </div>
+
+      <button class="scene02-door-clue" id="scene02DoorClue" type="button" aria-label="轻敲木门">
+        <img src="./assets/scene02/wooden_door_detail.png" alt="木门细节" />
+        <span class="door-ring-hint"></span>
+      </button>
+
+      <img class="scene02-lantern" src="./assets/scene02/street_lantern.png" alt="街巷灯笼" />
+
+      <div class="scene02-eave-reveal">
+        <svg class="eave-svg-reveal" viewBox="0 0 1000 360" preserveAspectRatio="xMidYMid meet" aria-label="燕尾屋檐描摹">
+          <defs>
+            <mask id="eaveImageMask" maskUnits="userSpaceOnUse">
+  <rect x="0" y="0" width="1000" height="360" fill="black" />
+  <path class="eave-mask-path eave-mask-main" ... />
+  <path class="eave-mask-path eave-mask-lower" ... />
+  <path class="eave-mask-path eave-mask-detail" ... />
+
+  <rect class="eave-mask-full" x="500" y="0" width="0" height="360" fill="white" opacity="0" />
+</mask>
+          </defs>
+
+          <image
+  class="eave-svg-image"
+  href="./assets/scene02/eave_outline_ref.png"
+  x="0"
+  y="0"
+  width="1000"
+  height="360"
+  preserveAspectRatio="xMidYMid meet"
+  mask="url(#eaveImageMask)"
+/>
+
+          <circle id="eaveBrushPoint" class="eave-brush-point" cx="45" cy="218" r="18" />
+        </svg>
+      </div>
+
+      <div class="scene02-brick-reveal">
+        <img src="./assets/scene02/brick_wall_detail.png" alt="红砖肌理" />
+      </div>
+
+      <div class="scene02-window-purpose">花窗后透出戏台光影，推开它进入南音戏台。</div>
+
+      <div class="scene02-window-focus">
+        <div class="scene02-window-light"></div>
+        <img class="window closed" src="./assets/scene02/window_closed.png" alt="关闭花窗" />
+        <img class="window open" src="./assets/scene02/window_open_light.png" alt="打开花窗" />
+      </div>
+
+      <div class="scene02-culture-note" id="scene02CultureNote"></div>
+
+      <div class="scene02-action-card" id="scene02ActionCard">
+        <div class="scene02-action-title" id="scene02ActionTitle">第一处：轻敲木门</div>
+        <p id="scene02DiscoveryText">先轻敲老街木门，唤醒古街里的第一处线索。</p>
+
+        <div class="scene02-control scene02-control-door is-active" data-step="door">
+          <button class="tap-btn" id="scene02DoorBtn" type="button">轻敲木门</button>
+          <span class="control-tip">门环轻响后，古街会慢慢亮起来</span>
+        </div>
+
+        <div class="scene02-control scene02-control-eave" data-step="eave">
+          <button class="hold-btn" id="scene02EaveHoldBtn" type="button">
+            <span class="hold-progress"></span>
+            <span class="hold-label">长按描屋檐</span>
+          </button>
+          <span class="control-tip">按住不放，让屋檐沿着笔触慢慢被画出来</span>
+        </div>
+
+        <div class="scene02-control scene02-control-brick" data-step="brick">
+          <div class="scrub-pad" id="scene02BrickPad">
+            <span class="scrub-fill"></span>
+            <span class="scrub-label">按住并左右擦拭红砖墙</span>
+          </div>
+          <span class="control-tip">沿着红砖墙来回擦拭，让砖纹慢慢浮现</span>
+        </div>
+
+        <div class="scene02-control scene02-control-window" data-step="window">
+          <div class="drag-pad" id="scene02WindowPad">
+            <span class="drag-fill"></span>
+            <span class="drag-label">按住向右推开花窗</span>
+          </div>
+          <span class="control-tip">窗后透出戏台光影时，继续向右推开入口</span>
+        </div>
+      </div>
+
+      <button class="main-btn next-btn" id="scene02NextBtn" data-next="3" disabled>进入戏台</button>
+    </section>
+
+    <!-- 第三幕：南音入耳 -->
+<section class="scene" id="scene03">
+  <img class="scene-bg scene03-bg" src="./assets/scene03/scene03_nanyin_bg.png" alt="南音戏台背景" />
+
+  <div class="scene03-ambient" aria-hidden="true"></div>
+
+  <div class="scene-title scene03-title">
+    <h1>南音入耳</h1>
+    <p>我先听出四部声源，让戏台慢慢亮起来。</p>
+  </div>
+
+  <div class="scene03-status" id="instrumentStatus">
+    点击亮起的乐器，辨认南音声源。
+  </div>
+
+  <div class="scene03-wave" id="scene03Wave" aria-hidden="true">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <div class="scene03-instrument-stage" id="scene03InstrumentStage">
+    <button
+      class="instrument scene03-instrument is-available"
+      data-instrument="pipa"
+      type="button"
+      aria-label="点亮琵琶"
+    >
+      <span class="instrument-light"></span>
+      <img src="./assets/scene03/instrument_pipa.png" alt="琵琶" />
+      <span class="instrument-label">琵琶</span>
+    </button>
+
+    <button
+      class="instrument scene03-instrument is-locked"
+      data-instrument="dongxiao"
+      type="button"
+      aria-label="点亮洞箫"
+    >
+      <span class="instrument-light"></span>
+      <img src="./assets/scene03/instrument_dongxiao.png" alt="洞箫" />
+      <span class="instrument-label">洞箫</span>
+    </button>
+
+    <button
+      class="instrument scene03-instrument is-locked"
+      data-instrument="sanxian"
+      type="button"
+      aria-label="点亮三弦"
+    >
+      <span class="instrument-light"></span>
+      <img src="./assets/scene03/instrument_sanxian.png" alt="三弦" />
+      <span class="instrument-label">三弦</span>
+    </button>
+
+    <button
+      class="instrument scene03-instrument is-locked"
+      data-instrument="paiban"
+      type="button"
+      aria-label="点亮拍板"
+    >
+      <span class="instrument-light"></span>
+      <img src="./assets/scene03/instrument_paiban.png" alt="拍板" />
+      <span class="instrument-label">拍板</span>
+    </button>
+  </div>
+
+  <!-- 乐器提示框：默认隐藏，点击乐器后才出现 -->
+  <div class="scene03-culture-tip tip-start" id="scene03CultureTip" aria-live="polite">
+    <img
+      class="scene03-tip-frame"
+      src="./assets/scene03/tip_frame_nanyin.png"
+      alt=""
+      aria-hidden="true"
+    />
+
+    <div class="scene03-tip-inner">
+      <span class="scene03-tip-label" id="scene03TipLabel">南音小记</span>
+      <p id="scene03TipText"></p>
+    </div>
+  </div>
+
+    <!-- 工尺谱提示框：四件乐器全部点亮后才出现 -->
+  <div class="scene03-gongche-card" id="scene03GongcheLine" aria-hidden="true">
+    <img
+      class="scene03-gongche-panel-img"
+      src="./assets/scene03/gongche_score_panel.png"
+      alt="第一行工尺谱：工 尺 上 六 五 乙 仩 工"
+    />
+  </div>
+
+  <button class="main-btn next-btn" id="scene03NextBtn" data-next="4" disabled>
+    听齐四声部后继续
+  </button>
+</section>
+
+ <!-- 第四幕：工乂入谱 -->
+<section class="scene" id="scene04">
+  <img
+    class="scene-bg scene04-bg"
+    src="./assets/scene04/gongche_scroll_bg_plain.png"
+    alt="工乂谱背景"
+  />
+
+  <div class="scene-title scene04-title">
+    <h1>工乂入谱</h1>
+    <p>听见声音还不够，我要把它顺着谱字拨出来。</p>
+  </div>
+
+  <!-- 交互前：打字机文化演示层 -->
+  <div class="scene04-intro-layer" id="scene04IntroLayer">
+    <img
+      class="scene04-intro-bg"
+      src="./assets/scene04/gongche_scroll_bg_plain.png"
+      alt="南音工乂谱文化演示背景"
+    />
+
+    <div class="scene04-intro-panel">
+      <img
+        class="scene04-intro-panel-img"
+        src="./assets/scene04/gongche_intro_panel.png"
+        alt=""
+        aria-hidden="true"
+      />
+
+      <div class="scene04-intro-text-wrap">
+        <p id="scene04IntroText"></p>
+      </div>
+    </div>
+
+    <button class="scene04-intro-continue" id="scene04IntroContinueBtn" type="button">
+      点击翻页&gt;&gt;
+    </button>
+  </div>
+
+  <!-- 工乂谱画卷文化展示层 -->
+  <div class="scene04-scroll-layer" id="scene04ScrollLayer">
+    <img
+      class="scene04-scroll-bg"
+      src="./assets/scene04/gongche_scroll_bg_plain.png"
+      alt="工乂谱画卷背景"
+    />
+
+    <div class="scene04-scroll-title">
+      <span>南音工乂谱长卷</span>
+      <p>从谱字、器乐到传承，展开一段泉州南音的声音记忆。</p>
+    </div>
+
+    <div class="scene04-scroll-box" id="scene04ScrollBox">
+      <img
+        class="scene04-scroll-img"
+        src="./assets/scene04/gongche_scroll_long.png"
+        alt="南音工乂谱文化介绍长卷"
+      />
+    </div>
+
+    <button class="scene04-scroll-continue" id="scene04ScrollContinueBtn" type="button">
+      继续入谱&gt;&gt;
+    </button>
+  </div>
+
+  <!-- 工乂谱节奏长按交互 -->
+  <div class="scene04-score-stage scene04-rhythm-stage" id="scoreBox">
+    <audio id="scene04RhythmAudio" preload="auto"></audio>
+
+    <div class="scene04-rhythm-header">
+      <div class="scene04-rhythm-label">工乂谱节奏练习</div>
+      <p id="scene04RhythmStatus">点击“开始接谱”，谱字落到判定线时，按住对应字位。</p>
+    </div>
+
+    <div class="scene04-rhythm-playfield" id="scene04RhythmPlayfield">
+      <div class="scene04-lane-grid" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <div class="scene04-rhythm-notes" id="scene04RhythmNotes"></div>
+
+      <div class="scene04-hit-line" aria-hidden="true">
+        <span class="hit-line-glow"></span>
+        <span class="hit-line-text">下落到此处开始长按</span>
+      </div>
+
+      <button class="scene04-rhythm-start-btn" id="scene04RhythmStartBtn" type="button">
+        开始接谱
+      </button>
+    </div>
+
+    <div class="scene04-hit-pads" id="scene04HitPads">
+      <button class="scene04-hit-pad" data-lane="0" type="button">
+        <span>乂</span>
+        <small>chà</small>
+      </button>
+
+      <button class="scene04-hit-pad" data-lane="1" type="button">
+        <span>工</span>
+        <small>gong</small>
+      </button>
+
+      <button class="scene04-hit-pad" data-lane="2" type="button">
+        <span>六</span>
+        <small>liu</small>
+      </button>
+
+      <button class="scene04-hit-pad" data-lane="3" type="button">
+        <span>思</span>
+        <small>si</small>
+      </button>
+
+      <button class="scene04-hit-pad" data-lane="4" type="button">
+        <span>一</span>
+        <small>yi</small>
+      </button>
+    </div>
+
+    <div class="scene04-tip-card" id="scene04Tip">
+      谱字落到判定线附近时，按住对应字位直到点亮。
+    </div>
+
+    <button class="scene04-retry-btn" id="scene04RetryBtn" type="button">
+      再试一次
+    </button>
+  </div>
+
+  <button class="main-btn next-btn" id="scene04NextBtn" data-next="5" disabled>
+    完成工乂谱节奏
+  </button>
+</section>
+
+   <!-- 第五幕：偶身初醒 -->
+<section class="scene" id="scene05">
+  <img
+    class="scene-bg scene05-bg"
+    src="./assets/scene05/scene05_puppet_bg.png"
+    alt="醒偶背景"
+  />
+
+  <div class="scene05-light" aria-hidden="true"></div>
+  <div class="scene05-shadow" aria-hidden="true"></div>
+
+  <div class="scene-title scene05-title">
+    <h1>偶身初醒</h1>
+    <p>古调已经响起，戏偶还在等我给它点上神采。</p>
+  </div>
+
+<!-- 第五幕交互前：木偶人物文化介绍 -->
+<div class="scene05-role-intro" id="scene05RoleIntro">
+  <div class="scene05-role-showcase">
+    <button class="scene05-role-arrow scene05-role-prev" id="scene05RolePrevBtn" type="button">
+      ‹
+    </button>
+
+    <div class="scene05-role-figure">
+      <span class="role-string role-string-left"></span>
+      <span class="role-string role-string-mid"></span>
+      <span class="role-string role-string-right"></span>
+
+      <img
+        class="scene05-role-img"
+        id="scene05RoleImg"
+        src="./assets/puppets/puppet_xiaosheng.png"
+        alt="木偶人物"
+      />
+    </div>
+
+    <button class="scene05-role-arrow scene05-role-next" id="scene05RoleNextBtn" type="button">
+      ›
+    </button>
+  </div>
+
+  <div class="scene05-role-dots" id="scene05RoleDots">
+    <span data-role-dot="xiaosheng"></span>
+    <span data-role-dot="huadan"></span>
+    <span data-role-dot="choujue"></span>
+  </div>
+
+ <div class="scene05-role-panel">
+  <img
+    class="scene05-role-panel-bg"
+    src="./assets/scene05/scene05_puppet_culture_panel.png"
+    alt=""
+    aria-hidden="true"
+  />
+
+  <div class="scene05-role-panel-content">
+    <div class="scene05-role-panel-top">
+      <strong id="scene05RoleTitle">小生木偶</strong>
+    </div>
+
+    <p id="scene05RoleText">
+      小生多表现青年男子、书生或俊雅人物。在线的牵引下，抬头、拱手、转身都讲究端正清朗，像把人物的气度藏进细小动作里。
+    </p>
+
+    <div class="scene05-role-tags" id="scene05RoleTags">
+      <span>行当：生</span>
+      <span>气质：清朗</span>
+      <span>动作：端正</span>
+    </div>
+  </div>
+</div>
+
+  <button class="scene05-role-continue" id="scene05RoleContinueBtn" type="button">
+    继续唤醒木偶
+  </button>
+</div>
+
+  <div class="scene05-guide-card" id="scene05GuideCard">
+    <div class="scene05-guide-label">牵偶小记</div>
+    <p id="scene05GuideText">
+      木偶的神气藏在眼神、衣纹、袖口与头饰里。请依次点亮四处纹样，让它慢慢醒来。
+    </p>
+  </div>
+
+  <!-- 分层木偶舞台 -->
+  <div class="scene05-layered-stage" id="scene05LayeredStage">
+    <div class="scene05-layered-puppet" id="scene05LayeredPuppet">
+  <img class="scene05-puppet-layer layer-shadow" data-puppet-layer="base_shadow" alt="" />
+  <img class="scene05-puppet-layer layer-full" data-puppet-layer="full" alt="" />
+  <img class="scene05-puppet-layer layer-body" data-puppet-layer="body" alt="" />
+  <img class="scene05-puppet-layer layer-left-arm" data-puppet-layer="left_arm" alt="" />
+  <img class="scene05-puppet-layer layer-right-arm" data-puppet-layer="right_arm" alt="" />
+  <img class="scene05-puppet-layer layer-head" data-puppet-layer="head" alt="" />
+
+  <div class="scene05-part-glow glow-eye" aria-hidden="true"></div>
+  <div class="scene05-part-glow glow-cloth" aria-hidden="true"></div>
+  <div class="scene05-part-glow glow-sleeve-left" aria-hidden="true"></div>
+  <div class="scene05-part-glow glow-sleeve-right" aria-hidden="true"></div>
+  <div class="scene05-part-glow glow-headwear" aria-hidden="true"></div>
+</div>
+  </div>
+
+  <!-- 四枚纹样按钮 -->
+  <div class="scene05-token-board" id="scene05TokenBoard">
+    <button class="scene05-token is-current" data-token="eye" type="button">
+      <span class="token-icon">目</span>
+      <strong>眼神</strong>
+      <small>点亮眉眼</small>
+    </button>
+
+    <button class="scene05-token" data-token="cloth" type="button">
+      <span class="token-icon">纹</span>
+      <strong>衣纹</strong>
+      <small>显出戏服</small>
+    </button>
+
+    <button class="scene05-token" data-token="sleeve" type="button">
+      <span class="token-icon">袖</span>
+      <strong>袖口</strong>
+      <small>牵动水袖</small>
+    </button>
+
+    <button class="scene05-token" data-token="headwear" type="button">
+      <span class="token-icon">冠</span>
+      <strong>头饰</strong>
+      <small>完成登台</small>
+    </button>
+  </div>
+
+  <div class="scene05-step-panel" id="scene05StepPanel">
+    <div class="scene05-step-title" id="scene05StepTitle">第一步：点亮眼神</div>
+    <p id="scene05StepText">先点击“眼神”纹样，让木偶抬头，看见戏台的灯。</p>
+
+    <div class="scene05-step-dots">
+      <span class="scene05-step-dot is-current" data-step-dot="eye">目</span>
+      <span class="scene05-step-dot" data-step-dot="cloth">衣</span>
+      <span class="scene05-step-dot" data-step-dot="sleeve">袖</span>
+      <span class="scene05-step-dot" data-step-dot="headwear">冠</span>
+    </div>
+  </div>
+
+  <button class="main-btn next-btn scene05-next-btn" id="scene05NextBtn" data-next="6" disabled>
+    点亮四处纹样
+  </button>
+</section>
+
+   <!-- 第六幕：潮偶送福 -->
+<section class="scene" id="scene06">
+  <img
+    class="scene-bg scene06-bg"
+    src="./assets/scene06/scene06_blessing_bg.png"
+    alt="潮偶送福背景"
+  />
+
+  <div class="scene06-stage-light" aria-hidden="true"></div>
+  <div class="scene06-curtain-glow" aria-hidden="true"></div>
+
+  <div class="scene-title scene06-title">
+    <h1>潮偶送福</h1>
+    <p>木偶已经醒来，三枚祝福签正从戏台上缓缓落下。</p>
+  </div>
+
+  <!-- 分层木偶：根据第一幕选择自动加载 -->
+  <div class="scene06-layered-stage" id="scene06LayeredStage">
+    <div class="scene06-layered-puppet" id="scene06LayeredPuppet">
+      <img class="scene06-puppet-layer scene06-layer-shadow" data-scene06-puppet-layer="base_shadow" alt="" />
+      <img class="scene06-puppet-layer scene06-layer-full" data-scene06-puppet-layer="full" alt="" />
+      <img class="scene06-puppet-layer scene06-layer-body" data-scene06-puppet-layer="body" alt="" />
+      <img class="scene06-puppet-layer scene06-layer-left-arm" data-scene06-puppet-layer="left_arm" alt="" />
+      <img class="scene06-puppet-layer scene06-layer-right-arm" data-scene06-puppet-layer="right_arm" alt="" />
+      <img class="scene06-puppet-layer scene06-layer-head" data-scene06-puppet-layer="head" alt="" />
+
+      <span class="scene06-string scene06-string-left"></span>
+      <span class="scene06-string scene06-string-mid"></span>
+      <span class="scene06-string scene06-string-right"></span>
+
+      <div class="scene06-action-light scene06-action-success-light" aria-hidden="true"></div>
+      <div class="scene06-action-light scene06-action-inspiration-light" aria-hidden="true">♪</div>
+      <div class="scene06-action-light scene06-action-luck-light" aria-hidden="true">✦</div>
+    </div>
+  </div>
+
+  <!-- 三枚祝福签 -->
+  <div class="scene06-blessing-board" id="scene06BlessingBoard">
+    <button class="blessing-card scene06-blessing-card" data-blessing="success" type="button">
+      <span class="blessing-tag-rope"></span>
+      <span class="blessing-tag-title">顺遂签</span>
+      <strong>步步有光</strong>
+      <small>愿我今日顺遂，步步有光。</small>
+    </button>
+
+    <button class="blessing-card scene06-blessing-card" data-blessing="inspiration" type="button">
+      <span class="blessing-tag-rope"></span>
+      <span class="blessing-tag-title">灵感签</span>
+      <strong>入耳成韵</strong>
+      <small>愿我灵感如南音入耳，慢慢生长。</small>
+    </button>
+
+    <button class="blessing-card scene06-blessing-card" data-blessing="luck" type="button">
+      <span class="blessing-tag-rope"></span>
+      <span class="blessing-tag-title">好运签</span>
+      <strong>好戏登场</strong>
+      <small>愿我把好运牵在手中，轻轻登场。</small>
+    </button>
+  </div>
+
+  <div class="scene06-blessing-result" id="scene06BlessingResult">
+    <div class="scene06-result-label">祝福语</div>
+    <p id="blessingText">请选择一枚祝福签，牵动木偶完成对应的祝福动作。</p>
+  </div>
+
+  <div class="scene06-finale-note" id="scene06FinaleNote">
+    祝福签已落入戏台，木偶准备继续合演。
+  </div>
+
+  <button class="main-btn next-btn scene06-next-btn" id="scene06NextBtn" data-next="7" disabled>
+    选择一枚祝福签
+  </button>
+</section>
+
+    <section class="scene" id="scene07">
+  <img class="scene07-bg" src="./assets/scene07/scene07_performance_bg.png" alt="" />
+
+  <div class="scene07-dark"></div>
+
+  <div class="scene07-music-instruments" aria-hidden="true">
+    <img class="scene07-music-instrument scene07-pipa" src="./assets/scene03/instrument_pipa.png" alt="" />
+    <img class="scene07-music-instrument scene07-dongxiao" src="./assets/scene03/instrument_dongxiao.png" alt="" />
+    <img class="scene07-music-instrument scene07-sanxian" src="./assets/scene03/instrument_sanxian.png" alt="" />
+    <img class="scene07-music-instrument scene07-paiban" src="./assets/scene03/instrument_paiban.png" alt="" />
+  </div>
+
+  <div class="scene07-title-wrap">
+    <h2>声偶合演</h2>
+    <p>我不再只是点拍，而是亲手牵线、走位、定势，完成最后一段合演。</p>
+  </div>
+
+  <div class="scene07-instruments" aria-hidden="true">
+    <img class="scene07-instrument instrument-pipa" src="./assets/scene03/instrument_pipa.png" alt="" />
+    <img class="scene07-instrument instrument-dongxiao" src="./assets/scene03/instrument_dongxiao.png" alt="" />
+    <img class="scene07-instrument instrument-sanxian" src="./assets/scene03/instrument_sanxian.png" alt="" />
+    <img class="scene07-instrument instrument-paiban" src="./assets/scene03/instrument_paiban.png" alt="" />
+  </div>
+
+  <div class="scene07-light-orbit">
+    <img class="scene07-motion-trail trail-one" src="./assets/scene07/motion_trail.png" alt="" />
+    <img class="scene07-motion-trail trail-two" src="./assets/scene07/motion_trail.png" alt="" />
+    <img class="scene07-beat-glow" src="./assets/scene07/beat_glow.png" alt="" />
+  </div>
+
+  <div class="scene07-puppet-stage">
+  <!-- 原单张木偶保留：作为定位锚点和失败回退 -->
+  <img
+    id="scene07Puppet"
+    class="scene07-puppet"
+    data-selected-puppet
+    src="./assets/puppets/puppet_xiaosheng.png"
+    alt="木偶"
+  />
+
+  <!-- 新增：分层提线木偶，只覆盖在原木偶位置内 -->
+  <div id="scene07PuppetRig" class="scene07-puppet-rig" data-role="xiaosheng" aria-hidden="true">
+    <span class="scene07-rig-line scene07-line-head" data-label="头"></span>
+<span class="scene07-rig-line scene07-line-body" data-label="身"></span>
+<span class="scene07-rig-line scene07-line-left-arm" data-label="左肩"></span>
+<span class="scene07-rig-line scene07-line-right-arm" data-label="右肩"></span>
+<span class="scene07-rig-line scene07-line-left-hand" data-label="左腕"></span>
+<span class="scene07-rig-line scene07-line-right-hand" data-label="右腕"></span>
+<span class="scene07-rig-line scene07-line-feet" data-label="脚"></span>
+
+<img class="scene07-rig-layer scene07-rig-shadow" data-rig-layer="shadow" alt="" />
+
+<div class="scene07-rig-feet-wrap">
+  <img class="scene07-rig-layer scene07-rig-feet" data-rig-layer="feet" alt="" />
+</div>
+
+<img class="scene07-rig-layer scene07-rig-body" data-rig-layer="body" alt="" />
+
+<div class="scene07-rig-arm-group scene07-rig-left-arm-group">
+  <img class="scene07-rig-layer scene07-rig-left-arm" data-rig-layer="leftArm" alt="" />
+</div>
+
+<div class="scene07-rig-arm-group scene07-rig-right-arm-group">
+  <img class="scene07-rig-layer scene07-rig-right-arm" data-rig-layer="rightArm" alt="" />
+</div>
+
+<div class="scene07-rig-hand-group scene07-rig-left-hand-group">
+  <img class="scene07-rig-layer scene07-rig-left-hand" data-rig-layer="leftHand" alt="" />
+</div>
+
+<div class="scene07-rig-hand-group scene07-rig-right-hand-group">
+  <img class="scene07-rig-layer scene07-rig-right-hand" data-rig-layer="rightHand" alt="" />
+</div>
+
+<div class="scene07-rig-head-wrap">
+  <img class="scene07-rig-layer scene07-rig-head" data-rig-layer="head" alt="" />
+</div>
+<div id="scene07BlessingScroll" class="scene07-blessing-scroll" aria-hidden="true">
+  <img
+    class="scene07-blessing-scroll-bg"
+    src="./assets/scene07/scene07_blessing_vertical_scroll.png"
+    alt=""
+    aria-hidden="true"
+  />
+
+  <div class="scene07-blessing-scroll-content">
+    <span id="scene07BlessingScrollTitle" class="scene07-blessing-scroll-title">顺遂签</span>
+    <span id="scene07BlessingScrollBody" class="scene07-blessing-scroll-body">
+      行路有风，所遇皆顺
+    </span>
+  </div>
+</div>
+  </div>
+</div>
+
+  <div class="scene07-guide-card">
+  <div class="scene07-guide-title">牵线合演</div>
+  <p id="scene07BeatText">跟着南音完成三段身段：长按提线亮相，横滑绕场走位，双击定势收神。</p>
+</div>
+
+  <div class="scene07-beat-area">
+  <button class="scene07-beat-btn beat-point" data-step="0" data-tip="长按 0.6 秒" type="button">
+    <img src="./assets/scene07/beat_point.png" alt="" />
+    <span>提线亮相</span>
+  </button>
+
+  <button class="scene07-beat-btn beat-point" data-step="1" data-tip="向右横滑" type="button">
+    <img src="./assets/scene07/beat_point.png" alt="" />
+    <span>绕场走位</span>
+  </button>
+
+  <button class="scene07-beat-btn beat-point" data-step="2" data-tip="连续双击" type="button">
+    <img src="./assets/scene07/beat_point.png" alt="" />
+    <span>定势收神</span>
+  </button>
+</div>
+
+  <button id="scene07FinalBtn" class="scene07-final-btn" type="button" disabled>
+    谢幕收声
+  </button>
+
+  <button
+    id="scene07NextBtn"
+    class="primary-btn next-btn scene07-next-btn"
+    data-next="8"
+    type="button"
+  >
+    完成合演
+  </button>
+</section>
+
+
+    <!-- 第八幕 -->
+<section class="scene" id="scene08">
+  <img
+    class="scene-bg scene08-bg"
+    src="./assets/scene08/scene08_final_bg.png"
+    alt="终幕背景"
+  />
+
+  <div class="scene-title scene08-title-wrap">
+    <h1>一票入戏</h1>
+    <p>六枚戏章已经点亮，我完成了自己的泉州木偶戏之旅。</p>
+  </div>
+
+  <!-- 中央悬浮戏票 -->
+  <div class="scene08-ticket-float">
+    <img
+      class="final-ticket-bg"
+      src="./assets/scene01/ticket_main.png"
+      alt="最终戏票"
+    />
+
+    <!-- 飞入并贴入戏票上方方框的固定路线图 -->
+    <img
+      class="scene08-route-poster"
+      src="./assets/scene08/scene08_route_poster.png"
+      alt="泉州偶戏路线图"
+    />
+
+    <!-- 六枚最终印章 -->
+    <div class="final-stamps">
+      <img src="./assets/stamps/stamp_street.png" alt="街巷章" />
+      <img src="./assets/stamps/stamp_listen.png" alt="南音章" />
+      <img src="./assets/stamps/stamp_score.png" alt="工尺谱章" />
+      <img src="./assets/stamps/stamp_awake.png" alt="醒偶章" />
+      <img src="./assets/stamps/stamp_blessing.png" alt="祝福章" />
+      <img src="./assets/stamps/stamp_show.png" alt="合演章" />
+    </div>
+  </div>
+
+  <!-- 选中的木偶再次出现 -->
+  <div class="scene08-puppet-wrap">
+    <img
+      class="selected-puppet scene08-final-puppet"
+      data-selected-puppet
+      alt="选中的木偶"
+    />
+
+    <div class="scene08-puppet-speech">
+      今日的戏章已经收齐，愿你把泉州的声、影与祝福，都带回心里。
+    </div>
+  </div>
+
+  <div class="ending-text">
+    <p>
+      从古街入戏，从南音入耳。<br />
+      我把泉州的灯影、声腔与木偶记在这一张戏票里。
+    </p>
+  </div>
+
+  <button class="scene08-restart-btn" id="restartBtn" type="button">
+    重新入戏
+  </button>
+</section>
+
+    <!-- 盖章动画层 -->
+    <div class="stamp-overlay" id="stampOverlay" aria-hidden="true">
+      <div class="stamp-ticket-wrap" id="stampTicketWrap">
+        <img class="stamp-ticket-img" src="./assets/scene01/ticket_main.png" alt="入戏票" />
+        <div class="stamp-placed-layer" id="stampPlacedLayer"></div>
+        <img class="stamp-drop-img" id="stampDropImg" src="./assets/stamps/stamp_street.png" alt="盖章" />
+      </div>
+    </div>
+  </main>
+
+<script src="./js/main.js?v=13"></script>
+</body>
+</html>
